@@ -2,7 +2,7 @@
 
 | **Name:** |Divyadharshini V| **Reg. No.:** |26004428 |
 |---|---|---|---|
-| **Date:** |04.12.2026| **Batch / Section:** | |
+| **Date:** |04.12.2026| **Batch / Section:** |305-26ODJ153|
 
 ---
 
